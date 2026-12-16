@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="lsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131622" />
+      <stop offset="100%" stop-color="#06070B" />
+    </linearGradient>
+    <linearGradient id="lsBeam" x1="15%" y1="85%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#EC4899" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#lsBg)" stroke="url(#lsBeam)" stroke-width="6" />
+  <circle cx="128" cy="128" r="68" stroke="url(#lsBeam)" stroke-width="8" fill="#8B5CF6" fill-opacity="0.1" />
+  <polygon points="110,94 166,128 110,162" fill="#38BDF8" />
+  <circle cx="128" cy="128" r="92" stroke="#EC4899" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="8 8" />
+</svg>
